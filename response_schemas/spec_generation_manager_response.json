@@ -1,0 +1,114 @@
+{
+  "agent_name": "Spec Generation Manager",
+  "agent_id": "699ed2b151e5b19e356ee7e5",
+  "description": "Coordinates the spec analysis and content generation workflow, routes the existing spec to sub-agents, and aggregates their outputs into a complete structured feature specification",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "spec_title": "string",
+    "analysis_summary": {
+      "total_gaps_found": "number",
+      "total_requirements": "number",
+      "total_dependencies": "number",
+      "quality_score": "string"
+    },
+    "sections": [
+      {
+        "section_id": "string",
+        "section_title": "string",
+        "content": "string",
+        "suggestions": [
+          {
+            "suggestion_id": "string",
+            "text": "string",
+            "reasoning": "string",
+            "type": "string"
+          }
+        ],
+        "status": "string"
+      }
+    ],
+    "implementation_phases": [
+      {
+        "phase_number": "number",
+        "phase_name": "string",
+        "description": "string",
+        "duration": "string",
+        "milestones": [
+          "string"
+        ],
+        "dependencies": [
+          "string"
+        ]
+      }
+    ],
+    "technical_constraints": [
+      {
+        "constraint": "string",
+        "impact": "string",
+        "mitigation": "string"
+      }
+    ],
+    "dependency_map": [
+      {
+        "from": "string",
+        "to": "string",
+        "type": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "spec_title": "sample string",
+    "analysis_summary": {
+      "total_gaps_found": 0,
+      "total_requirements": 0,
+      "total_dependencies": 0,
+      "quality_score": "sample string"
+    },
+    "sections": [
+      {
+        "section_id": "sample string",
+        "section_title": "sample string",
+        "content": "sample string",
+        "suggestions": [
+          {
+            "suggestion_id": "sample string",
+            "text": "sample string",
+            "reasoning": "sample string",
+            "type": "sample string"
+          }
+        ],
+        "status": "sample string"
+      }
+    ],
+    "implementation_phases": [
+      {
+        "phase_number": 0,
+        "phase_name": "sample string",
+        "description": "sample string",
+        "duration": "sample string",
+        "milestones": [
+          "sample string"
+        ],
+        "dependencies": [
+          "sample string"
+        ]
+      }
+    ],
+    "technical_constraints": [
+      {
+        "constraint": "sample string",
+        "impact": "sample string",
+        "mitigation": "sample string"
+      }
+    ],
+    "dependency_map": [
+      {
+        "from": "sample string",
+        "to": "sample string",
+        "type": "sample string"
+      }
+    ]
+  }
+}

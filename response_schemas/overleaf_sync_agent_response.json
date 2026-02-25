@@ -1,0 +1,52 @@
+{
+  "agent_name": "Overleaf Sync Agent",
+  "agent_id": "699ed2c451e5b19e356ee7f1",
+  "description": "Formats the approved spec into LaTeX-compatible structure and syncs it to the user's Overleaf project via API, handling version control metadata and document organization",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "latex_content": "string",
+    "document_metadata": {
+      "title": "string",
+      "version": "string",
+      "date": "string",
+      "author": "string",
+      "change_summary": "string"
+    },
+    "sync_status": "string",
+    "overleaf_project_id": "string",
+    "document_structure": [
+      {
+        "section": "string",
+        "page_estimate": "number"
+      }
+    ]
+  },
+  "example_response": {
+    "latex_content": "sample string",
+    "document_metadata": {
+      "title": "sample string",
+      "version": "sample string",
+      "date": "sample string",
+      "author": "sample string",
+      "change_summary": "sample string"
+    },
+    "sync_status": "sample string",
+    "overleaf_project_id": "sample string",
+    "document_structure": [
+      {
+        "section": "sample string",
+        "page_estimate": 0
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

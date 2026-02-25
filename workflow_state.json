@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "spec_analyzer": {
+      "agent_id": "699ed29a5148063c95c021e5",
+      "name": "Spec Analyzer Agent"
+    },
+    "content_generator": {
+      "agent_id": "699ed29b5ca3273b3005878b",
+      "name": "Content Generator Agent"
+    },
+    "spec_generation_manager": {
+      "agent_id": "699ed2b151e5b19e356ee7e5",
+      "name": "Spec Generation Manager"
+    },
+    "overleaf_sync": {
+      "agent_id": "699ed2c451e5b19e356ee7f1",
+      "name": "Overleaf Sync Agent"
+    }
+  }
+}

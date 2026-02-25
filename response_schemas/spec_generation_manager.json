@@ -1,0 +1,102 @@
+{
+  "agent_name": "Spec Generation Manager",
+  "agent_id": "699ed2b151e5b19e356ee7e5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "spec_title": {"type": "string"},
+      "analysis_summary": {
+        "type": "object",
+        "properties": {
+          "total_gaps_found": {"type": "number"},
+          "total_requirements": {"type": "number"},
+          "total_dependencies": {"type": "number"},
+          "quality_score": {"type": "string"}
+        },
+        "required": ["total_gaps_found", "total_requirements", "total_dependencies", "quality_score"],
+        "additionalProperties": false
+      },
+      "sections": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "section_id": {"type": "string"},
+            "section_title": {"type": "string"},
+            "content": {"type": "string"},
+            "suggestions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "suggestion_id": {"type": "string"},
+                  "text": {"type": "string"},
+                  "reasoning": {"type": "string"},
+                  "type": {"type": "string"}
+                },
+                "required": ["suggestion_id", "text", "reasoning", "type"],
+                "additionalProperties": false
+              }
+            },
+            "status": {"type": "string"}
+          },
+          "required": ["section_id", "section_title", "content", "suggestions", "status"],
+          "additionalProperties": false
+        }
+      },
+      "implementation_phases": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "phase_number": {"type": "number"},
+            "phase_name": {"type": "string"},
+            "description": {"type": "string"},
+            "duration": {"type": "string"},
+            "milestones": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "dependencies": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          },
+          "required": ["phase_number", "phase_name", "description", "duration", "milestones", "dependencies"],
+          "additionalProperties": false
+        }
+      },
+      "technical_constraints": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "constraint": {"type": "string"},
+            "impact": {"type": "string"},
+            "mitigation": {"type": "string"}
+          },
+          "required": ["constraint", "impact", "mitigation"],
+          "additionalProperties": false
+        }
+      },
+      "dependency_map": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "from": {"type": "string"},
+            "to": {"type": "string"},
+            "type": {"type": "string"}
+          },
+          "required": ["from", "to", "type"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["spec_title", "analysis_summary", "sections", "implementation_phases", "technical_constraints", "dependency_map"],
+    "additionalProperties": false
+  }
+}

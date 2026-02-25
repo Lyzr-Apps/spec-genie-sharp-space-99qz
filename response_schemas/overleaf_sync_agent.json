@@ -1,0 +1,41 @@
+{
+  "agent_name": "Overleaf Sync Agent",
+  "agent_id": "699ed2c451e5b19e356ee7f1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "latex_content": {"type": "string"},
+      "document_metadata": {
+        "type": "object",
+        "properties": {
+          "title": {"type": "string"},
+          "version": {"type": "string"},
+          "date": {"type": "string"},
+          "author": {"type": "string"},
+          "change_summary": {"type": "string"}
+        },
+        "required": ["title", "version", "date", "author", "change_summary"],
+        "additionalProperties": false
+      },
+      "sync_status": {"type": "string"},
+      "overleaf_project_id": {"type": "string"},
+      "document_structure": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "section": {"type": "string"},
+            "page_estimate": {"type": "number"}
+          },
+          "required": ["section", "page_estimate"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["latex_content", "document_metadata", "sync_status", "overleaf_project_id", "document_structure"],
+    "additionalProperties": false
+  }
+}

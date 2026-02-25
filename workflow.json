@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Spec Input", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Spec Generation Manager", "nodeCategory": "agent"},
+    {"id": "analyzer_agent", "type": "Agent", "label": "Spec Analyzer Agent", "nodeCategory": "agent"},
+    {"id": "generator_agent", "type": "Agent", "label": "Content Generator Agent", "nodeCategory": "agent"},
+    {"id": "overleaf_agent", "type": "Agent", "label": "Overleaf Sync Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Final Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "analyzer_agent"},
+    {"source": "manager_agent", "target": "generator_agent"},
+    {"source": "manager_agent", "target": "overleaf_agent"},
+    {"source": "overleaf_agent", "target": "output_node"}
+  ]
+}
